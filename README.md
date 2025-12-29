@@ -109,14 +109,20 @@ Model terbaik dipilih berdasarkan nilai akurasi tertinggi dari hasil pengujian.
 │   ├── dataset1_rf.pkl
 │   ├── dataset1_knn.pkl
 │   └── dataset1_dt.pkl
+│   ├── dataset2_svm.pkl
+│   ├── dataset2_rf.pkl
+│   ├── dataset2_knn.pkl
+│   └── dataset2_dt.pkl
 │
 ├── 📁 dataset
 │   ├── Stress_dataset.csv
 │   └── StressLevelDataset.csv
 │
 │
-├── Laporan.pdf
+├── Laporan Prediksi Stress.pdf
 ├── README.md
+├── jenisStress.ipynb
+├── levelStress.ipynb
 └── stress.py
 ```
 
